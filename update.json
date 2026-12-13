@@ -1,0 +1,10 @@
+{
+  "version": "2.8.0",
+  "changelog": "- Mobil uygulamaya (Android ve iOS) ayarları koruyarak doğrudan güncelleyen denetim tuşu eklendi.\n- Sağ taraftaki Releases paneli Windows, Linux, macOS ve Android sürümlerini tek tıkla indirecek şekilde düzenlendi.",
+  "sha256_win": "cb81760a262f08129a33787c86cf5aec46207f3d79da596549a05e629a2bce2d",
+  "download_url_win": "https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup.exe",
+  "download_url_linux": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest/download/AtikDPI-Linux-x64.tar.gz",
+  "download_url_macos": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest/download/AtikDPI-macOS.zip",
+  "download_url_android": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest/download/AtikDPI-Android.apk",
+  "release_url": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest"
+}
