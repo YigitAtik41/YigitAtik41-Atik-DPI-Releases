@@ -1,4 +1,4 @@
-fc53e8411bae18ae0db159dde8a938f51d1318dd34acc27be9e3c3c501a8b9a4  AtikDPI-Setup-v2.8.0.exe
-9eff8b040f7ceafebfd54c393f28e03333f6dcdb9ed283bc168f84cc5995b654  AtikDPI-Linux-x64-v2.8.0.tar.gz
-08feca2efec51c549d8394c7a76a089852b09a7b9092c9c14500e1c2fe42e1fd  AtikDPI-macOS-v2.8.0.zip
-5be5d68fe0e0314805ce6a9bd96d63f7130dad0a0e893bf5d30c4ae74828b1ed  AtikDPI-Android-v2.8.0.apk
+e9d7d38bb61ddd5b4ca4a6c3f36957cbe092c1bbf631c50754a869beaa59fc2d  AtikDPI-Setup-v2.8.0.exe
+c79deb6fe8847f8fd0b27c557094a14d2a511a1871cad4a81f28053f662d13a8  AtikDPI-Linux-x64-v2.8.0.tar.gz
+8ae4ee9cdc79eb215c46a0abb8f45f2e2040cb4853aee36d39e69b8720cd0255  AtikDPI-macOS-v2.8.0.zip
+0007297ae99a94029e8a5d1e029e69a6e3999dfafc40e7a8bf6b105989ff2561  AtikDPI-Android-v2.8.0.apk

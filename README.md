@@ -1,6 +1,6 @@
 # Atik DPI
 
-Atik DPI (`v2.8.0`) is a lightweight, local DPI bypass tool with built-in DNS-over-HTTPS (DoH) and on-device ad and pop-up filtering. It runs directly on your device without third-party VPN servers or kernel drivers.
+Atik DPI (`v2.8.0 LTS`) is a lightweight, local DPI bypass tool with built-in DNS-over-HTTPS (DoH) and on-device ad and pop-up filtering. It runs directly on your device without third-party VPN servers or kernel drivers.
 
 This repository hosts compiled public releases and verification checksums only. Application source code is kept private.
 
@@ -8,7 +8,7 @@ This repository hosts compiled public releases and verification checksums only. 
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| Windows (x64 / x86) | `AtikDPI-Setup-v2.8.0.exe` (~664 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Setup-v2.8.0.exe) |
+| Windows (x64 / x86) | `AtikDPI-Setup-v2.8.0.exe` (~652 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Setup-v2.8.0.exe) |
 | Linux (x64) | `AtikDPI-Linux-x64-v2.8.0.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 | macOS (Universal) | `AtikDPI-macOS-v2.8.0.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-macOS-v2.8.0.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 | Android (5.0 – 15 / API 21–35) | `AtikDPI-Android-v2.8.0.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Android-v2.8.0.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
@@ -54,7 +54,7 @@ Get-FileHash .\AtikDPI-Setup-v2.8.0.exe -Algorithm SHA256
 Expected SHA-256 for `v2.8.0` (`AtikDPI-Setup-v2.8.0.exe`):
 
 ```text
-fc53e8411bae18ae0db159dde8a938f51d1318dd34acc27be9e3c3c501a8b9a4
+e9d7d38bb61ddd5b4ca4a6c3f36957cbe092c1bbf631c50754a869beaa59fc2d
 ```
 
 Checksums for all platforms are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
@@ -71,13 +71,13 @@ Copyright © 2026 Yiğit Atik™. See [`LICENSE`](LICENSE) for terms.
 
 ## Türkçe Açıklama ve Kurulum
 
-Atik DPI (`v2.8.0`), yerleşik şifreli DNS (DoH) ve cihaz içi reklam/pop-up filtreleme özelliklerine sahip yerel bir DPI aşma aracıdır. Herhangi bir harici VPN sunucusu veya çekirdek (kernel) sürücüsü kullanmadan doğrudan cihazınızda çalışır.
+Atik DPI (`v2.8.0 LTS`), yerleşik şifreli DNS (DoH) ve cihaz içi reklam/pop-up filtreleme özelliklerine sahip yerel bir DPI aşma aracıdır. Herhangi bir harici VPN sunucusu veya çekirdek (kernel) sürücüsü kullanmadan doğrudan cihazınızda çalışır.
 
 Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri paylaşılır; uygulamanın kaynak kodu gizli tutulur.
 
 ### İndirme ve Kurulum
 
-- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.8.0.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) (~664 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
+- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.8.0.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) (~652 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
 - **Linux (x64):**
   ```bash
   curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
@@ -102,7 +102,7 @@ Get-FileHash .\AtikDPI-Setup-v2.8.0.exe -Algorithm SHA256
 ```
 
 `v2.8.0` (`AtikDPI-Setup-v2.8.0.exe`) beklenen özeti:
-`fc53e8411bae18ae0db159dde8a938f51d1318dd34acc27be9e3c3c501a8b9a4`
+`e9d7d38bb61ddd5b4ca4a6c3f36957cbe092c1bbf631c50754a869beaa59fc2d`
 
 ### Gizlilik, Güvenlik ve Lisans
 
