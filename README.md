@@ -8,30 +8,30 @@ This repository hosts compiled public releases and verification checksums only. 
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| Windows (x64 / x86) | `AtikDPI-Setup.exe` (~657 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup.exe) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| Linux (x64) | `AtikDPI-Linux-x64.tar.gz` | [GitHub Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| macOS (Universal) | `AtikDPI-macOS.zip` | [GitHub Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| Android (5.0 – 15 / API 21–35) | `AtikDPI-Android.apk` | [GitHub Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| Windows (x64 / x86) | `AtikDPI-Setup-v2.8.0.exe` (~658 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Setup-v2.8.0.exe) |
+| Linux (x64) | `AtikDPI-Linux-x64-v2.8.0.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| macOS (Universal) | `AtikDPI-macOS-v2.8.0.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-macOS-v2.8.0.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| Android (5.0 – 15 / API 21–35) | `AtikDPI-Android-v2.8.0.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Android-v2.8.0.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 
 ## Installation
 
 ### Windows
-1. Download [`AtikDPI-Setup.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup.exe).
+1. Download [`AtikDPI-Setup-v2.8.0.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe).
 2. Run the installer (administrator privileges are not required).
 3. Future updates can be installed in place from **Settings -> Check for updates** without resetting your configuration.
 
 ### Linux (x64)
-Run the command below in a terminal to download and install the latest build:
+Run the command below in a terminal to download and install `v2.8.0`:
 ```bash
-curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest/download/AtikDPI-Linux-x64.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
+curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
 ```
 
 ### macOS
-1. Download `AtikDPI-macOS.zip` from [GitHub Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest).
+1. Download [`AtikDPI-macOS-v2.8.0.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-macOS-v2.8.0.zip).
 2. Extract the archive and move `Atik DPI.app` to your **Applications** folder.
 
 ### Android
-1. Download `AtikDPI-Android.apk` from [GitHub Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest).
+1. Download [`AtikDPI-Android-v2.8.0.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Android-v2.8.0.apk).
 2. Open the APK file to install (allow installation from your browser or file manager if prompted).
 3. Use **Settings -> Check for updates** inside the app to update in place while keeping your settings.
 
@@ -48,16 +48,16 @@ curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases
 Verify the Windows installer after downloading:
 
 ```powershell
-Get-FileHash .\AtikDPI-Setup.exe -Algorithm SHA256
+Get-FileHash .\AtikDPI-Setup-v2.8.0.exe -Algorithm SHA256
 ```
 
-Expected SHA-256 for `v2.8.0` (`AtikDPI-Setup.exe`):
+Expected SHA-256 for `v2.8.0` (`AtikDPI-Setup-v2.8.0.exe`):
 
 ```text
-8daae204e76828fddce9c9dea2542a4f05507147fd3ffef912fd580ae9d6cfb7
+16087f3b67586f2fe389f009d31d0fa3b62951019b039ad59d11f8669da18cbd
 ```
 
-Reference checksums are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
+Checksums for all platforms are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ## Privacy, Security & License
 
@@ -77,13 +77,13 @@ Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri 
 
 ### İndirme ve Kurulum
 
-- **Windows (x64 / x86):** [AtikDPI-Setup.exe](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup.exe) (~657 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
+- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.8.0.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) (~658 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
 - **Linux (x64):**
   ```bash
-  curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest/download/AtikDPI-Linux-x64.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
+  curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
   ```
-- **macOS:** [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) sayfasından `AtikDPI-macOS.zip` arşivini indirip `Atik DPI.app` dosyasını **Applications** klasörüne taşıyın.
-- **Android (5.0 – 15 / API 21–35):** [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) sayfasından `AtikDPI-Android.apk` dosyasını indirip kurun (istenirse tarayıcı/dosya yöneticisi için yükleme izni verin). Uygulama içindeki **Ayarlar -> Güncellemeleri denetle** düğmesiyle ayarlarınızı koruyarak yerinde güncelleyebilirsiniz.
+- **macOS:** [`AtikDPI-macOS-v2.8.0.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-macOS-v2.8.0.zip) arşivini indirip `Atik DPI.app` dosyasını **Applications** klasörüne taşıyın.
+- **Android (5.0 – 15 / API 21–35):** [`AtikDPI-Android-v2.8.0.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Android-v2.8.0.apk) dosyasını indirip kurun (istenirse tarayıcı/dosya yöneticisi için yükleme izni verin). Uygulama içindeki **Ayarlar -> Güncellemeleri denetle** düğmesiyle ayarlarınızı koruyarak yerinde güncelleyebilirsiniz.
 
 ### Özellikler
 
@@ -98,11 +98,11 @@ Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri 
 İndirdiğiniz Windows kurulum dosyasını doğrulamak için PowerShell üzerinde şu komutu çalıştırabilirsiniz:
 
 ```powershell
-Get-FileHash .\AtikDPI-Setup.exe -Algorithm SHA256
+Get-FileHash .\AtikDPI-Setup-v2.8.0.exe -Algorithm SHA256
 ```
 
-`v2.8.0` (`AtikDPI-Setup.exe`) beklenen özeti:
-`8daae204e76828fddce9c9dea2542a4f05507147fd3ffef912fd580ae9d6cfb7`
+`v2.8.0` (`AtikDPI-Setup-v2.8.0.exe`) beklenen özeti:
+`16087f3b67586f2fe389f009d31d0fa3b62951019b039ad59d11f8669da18cbd`
 
 ### Gizlilik, Güvenlik ve Lisans
 
