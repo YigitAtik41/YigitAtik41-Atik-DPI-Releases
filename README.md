@@ -54,7 +54,7 @@ Get-FileHash .\AtikDPI-Setup.exe -Algorithm SHA256
 Expected SHA-256 for `v2.8.0` (`AtikDPI-Setup.exe`):
 
 ```text
-cb81760a262f08129a33787c86cf5aec46207f3d79da596549a05e629a2bce2d
+8daae204e76828fddce9c9dea2542a4f05507147fd3ffef912fd580ae9d6cfb7
 ```
 
 Reference checksums are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
@@ -102,7 +102,7 @@ Get-FileHash .\AtikDPI-Setup.exe -Algorithm SHA256
 ```
 
 `v2.8.0` (`AtikDPI-Setup.exe`) beklenen özeti:
-`cb81760a262f08129a33787c86cf5aec46207f3d79da596549a05e629a2bce2d`
+`8daae204e76828fddce9c9dea2542a4f05507147fd3ffef912fd580ae9d6cfb7`
 
 ### Gizlilik, Güvenlik ve Lisans
 
