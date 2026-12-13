@@ -8,7 +8,7 @@ This repository hosts compiled public releases and verification checksums only. 
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| Windows (x64 / x86) | `AtikDPI-Setup-v2.8.0.exe` (~658 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Setup-v2.8.0.exe) |
+| Windows (x64 / x86) | `AtikDPI-Setup-v2.8.0.exe` (~662 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Setup-v2.8.0.exe) |
 | Linux (x64) | `AtikDPI-Linux-x64-v2.8.0.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 | macOS (Universal) | `AtikDPI-macOS-v2.8.0.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-macOS-v2.8.0.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 | Android (5.0 – 15 / API 21–35) | `AtikDPI-Android-v2.8.0.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Android-v2.8.0.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
@@ -54,7 +54,7 @@ Get-FileHash .\AtikDPI-Setup-v2.8.0.exe -Algorithm SHA256
 Expected SHA-256 for `v2.8.0` (`AtikDPI-Setup-v2.8.0.exe`):
 
 ```text
-16087f3b67586f2fe389f009d31d0fa3b62951019b039ad59d11f8669da18cbd
+695d69da4b9f6a0c48577437ae22893bb6562dedca9d5f8ac839c01374d3e820
 ```
 
 Checksums for all platforms are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
@@ -77,7 +77,7 @@ Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri 
 
 ### İndirme ve Kurulum
 
-- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.8.0.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) (~658 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
+- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.8.0.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.8.0.exe) (~662 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
 - **Linux (x64):**
   ```bash
   curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.8.0/AtikDPI-Linux-x64-v2.8.0.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
@@ -102,7 +102,7 @@ Get-FileHash .\AtikDPI-Setup-v2.8.0.exe -Algorithm SHA256
 ```
 
 `v2.8.0` (`AtikDPI-Setup-v2.8.0.exe`) beklenen özeti:
-`16087f3b67586f2fe389f009d31d0fa3b62951019b039ad59d11f8669da18cbd`
+`695d69da4b9f6a0c48577437ae22893bb6562dedca9d5f8ac839c01374d3e820`
 
 ### Gizlilik, Güvenlik ve Lisans
 
