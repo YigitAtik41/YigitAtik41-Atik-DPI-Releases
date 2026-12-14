@@ -1,24 +1,31 @@
-Atik DPI
+Atik DPI Software License & Terms of Use
 Copyright (c) 2026 Yiğit Atik™. All rights reserved.
 
 "Atik DPI" and "Yiğit Atik™" are trademarks of Yiğit Atik.
 
-MIT License (Source Code)
+1. Grant of License (Unmodified Binaries)
+Permission is hereby granted to end users to download, install, and use the
+unmodified compiled binary distributions of Atik DPI strictly for personal,
+non-commercial use, subject to the terms below.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+2. Restrictions
+Source code is proprietary and kept confidential unless explicitly released
+under separate written terms. You may not:
+  - Reverse engineer, decompile, disassemble, patch, or attempt to extract
+    internal keys or protected logic from the compiled binaries;
+  - Modify, redistribute modified builds, resell, rent, or sublicense the
+    software or any part thereof without prior written permission from Yiğit Atik.
 
-The above copyright notice, trademark notice, and this permission notice shall
-be included in all copies or substantial portions of the Software.
+3. Lawful Use & User Responsibility
+Atik DPI is a general-purpose local network configuration and filtering utility.
+The user assumes sole responsibility for ensuring that their use complies with
+all applicable local laws, regulations, network policies, and third-party
+service agreements.
 
+4. Disclaimer of Warranty & Limitation of Liability
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
 IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE.
