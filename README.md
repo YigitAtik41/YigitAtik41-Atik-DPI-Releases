@@ -1,6 +1,6 @@
 # Atik DPI
 
-Atik DPI (`v2.9.1 LTS`) is a lightweight local network optimization, encrypted DNS (DoH), and optional on-device ad and pop-up filtering utility. It runs directly on your device without remote proxy servers or kernel drivers.
+Atik DPI (`v2.9.2 LTS`) is a lightweight local network optimization, encrypted DNS (DoH), and optional on-device ad and pop-up filtering utility. It runs directly on your device without remote proxy servers or kernel drivers.
 
 This repository hosts compiled public releases and verification checksums only. Application source code is kept private.
 
@@ -8,30 +8,30 @@ This repository hosts compiled public releases and verification checksums only. 
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| Windows (x64 / x86) | `AtikDPI-Setup-v2.9.1.exe` (~676 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.1.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Setup-v2.9.1.exe) |
-| Linux (x64) | `AtikDPI-Linux-x64-v2.9.1.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Linux-x64-v2.9.1.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| macOS (Universal) | `AtikDPI-macOS-v2.9.1.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-macOS-v2.9.1.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| Android (5.0 – 16 / API 21–36) | `AtikDPI-Android-v2.9.1.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Android-v2.9.1.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| Windows (x64 / x86) | `AtikDPI-Setup-v2.9.2.exe` (~684 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.2.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Setup-v2.9.2.exe) |
+| Linux (x64) | `AtikDPI-Linux-x64-v2.9.2.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Linux-x64-v2.9.2.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| macOS (Universal) | `AtikDPI-macOS-v2.9.2.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-macOS-v2.9.2.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| Android (5.0 – 16 / API 21–36) | `AtikDPI-Android-v2.9.2.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Android-v2.9.2.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 
 ## Installation
 
 ### Windows
-1. Download [`AtikDPI-Setup-v2.9.1.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.1.exe).
+1. Download [`AtikDPI-Setup-v2.9.2.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.2.exe).
 2. Run the installer (administrator privileges are not required).
 3. Future updates can be installed in place from **Settings -> Check for updates** without resetting your configuration.
 
 ### Linux (x64)
-Run the command below in a terminal to download and install `v2.9.1`:
+Run the command below in a terminal to download and install `v2.9.2`:
 ```bash
-curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Linux-x64-v2.9.1.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
+curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Linux-x64-v2.9.2.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
 ```
 
 ### macOS
-1. Download [`AtikDPI-macOS-v2.9.1.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-macOS-v2.9.1.zip).
+1. Download [`AtikDPI-macOS-v2.9.2.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-macOS-v2.9.2.zip).
 2. Extract the archive and move `Atik DPI.app` to your **Applications** folder.
 
 ### Android
-1. Download [`AtikDPI-Android-v2.9.1.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Android-v2.9.1.apk).
+1. Download [`AtikDPI-Android-v2.9.2.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Android-v2.9.2.apk).
 2. Open the APK file to install (allow installation from your browser or file manager if prompted).
 3. Use **Settings -> Check for updates** inside the app to update in place while keeping your settings.
 
@@ -47,43 +47,46 @@ curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases
 Verify the Windows installer after downloading:
 
 ```powershell
-Get-FileHash .\AtikDPI-Setup-v2.9.1.exe -Algorithm SHA256
+Get-FileHash .\AtikDPI-Setup-v2.9.2.exe -Algorithm SHA256
 ```
 
-Expected SHA-256 for `v2.9.1` (`AtikDPI-Setup-v2.9.1.exe`):
+Expected SHA-256 for `v2.9.2` (`AtikDPI-Setup-v2.9.2.exe`):
 
 ```text
-d1893a3ffcbc64453c88bed47f311378270c931f3c602f03113b595e68677287
+369456bac12b162c87f9188d5817e2f4a5682598c9c162c8ffb5983199e1f79c
 ```
 
 Checksums for all platforms are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
 
 ## Legal Notice, Privacy & License
 
-- **General Terms & Responsibility:** Atik DPI is provided strictly **"AS IS"**, without warranty of any kind, solely for personal, lawful, non-commercial use on the user's own device. The user assumes full responsibility for complying with applicable local laws, regulations, and third-party terms of service.
-- **Privacy:** Atik DPI never collects, logs, or uploads browsing history, visited URLs, DNS queries, or personal files. Minimal technical status and access-control telemetry may be exchanged end-to-end encrypted (`AES-256-GCM` over `TLS 1.2/1.3`).
-- **Update Integrity:** Update checks verify `update.json` over HTTPS and validate the package `SHA-256` digest before applying any update.
-- **Protection & Restrictions:** Reverse engineering, decompilation, binary patching, or unauthorized redistribution of compiled binaries is prohibited.
+- **General-Purpose Utility & Lawful Use:** Atik DPI is a general-purpose, client-side local network configuration and filtering utility. It does not circumvent authentication, paywalls, or authorized access controls, and does not access external services on the user's behalf.
+- **Sole User Responsibility:** The user assumes sole and exclusive responsibility for ensuring that installation and use comply with applicable local laws, regulations, network policies, and third-party terms of service.
+- **No Warranty & Limitation of Liability:** Provided strictly **"AS IS"** and **"AS AVAILABLE"** without warranty of any kind. To the maximum extent permitted by law, the author is not liable for any direct, indirect, incidental, consequential, or regulatory damages, service interruptions, or account actions arising from use or inability to use the software.
+- **No Affiliation / Trademarks:** `Atik DPI` and `Yiğit Atik™` are trademarks of Yiğit Atik. Any third-party service names mentioned for compatibility belong to their respective owners and imply no affiliation or endorsement.
+- **Privacy (KVKK / GDPR):** Atik DPI never collects, inspects, stores, or uploads browsing history, visited URLs, DNS queries, packet payloads, or personal files. Minimal technical session and device-access status may be transmitted end-to-end encrypted using per-message `HKDF-SHA256` keys and `AES-256-GCM` over `TLS 1.2/1.3`.
+- **Update & Binary Integrity:** Update checks read `update.json` over HTTPS and verify cryptographic `SHA-256` package digests before execution.
+- **Anti-Tamper & License Restrictions:** Reverse engineering, decompilation, binary/memory patching, debugging, hooking, key extraction, or unauthorized redistribution of compiled binaries is prohibited.
 
-Copyright © 2026 Yiğit Atik™. See [`LICENSE`](LICENSE) for full terms.
+Copyright © 2026 Yiğit Atik™. See [`LICENSE`](LICENSE) for full binding terms.
 
 ---
 
 ## Türkçe Açıklama ve Kurulum
 
-Atik DPI (`v2.9.1 LTS`), yerel ağ düzenleme, yerleşik şifreli DNS (DoH) ve isteğe bağlı cihaz içi reklam/pop-up filtreleme sunan hafif bir yardımcı yazılımdır. Uzak sunucular veya çekirdek (kernel) sürücüsü kullanmadan doğrudan cihazınızda çalışır.
+Atik DPI (`v2.9.2 LTS`), yerel ağ düzenleme, yerleşik şifreli DNS (DoH) ve isteğe bağlı cihaz içi reklam/pop-up filtreleme sunan hafif bir yardımcı yazılımdır. Uzak sunucular veya çekirdek (kernel) sürücüsü kullanmadan doğrudan cihazınızda çalışır.
 
 Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri paylaşılır; uygulamanın kaynak kodu gizli tutulur.
 
 ### İndirme ve Kurulum
 
-- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.9.1.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.1.exe) (~676 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
+- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.9.2.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.2.exe) (~684 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
 - **Linux (x64):**
   ```bash
-  curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Linux-x64-v2.9.1.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
+  curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Linux-x64-v2.9.2.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
   ```
-- **macOS:** [`AtikDPI-macOS-v2.9.1.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-macOS-v2.9.1.zip) arşivini indirip `Atik DPI.app` dosyasını **Applications** klasörüne taşıyın.
-- **Android (5.0 – 16 / API 21–36):** [`AtikDPI-Android-v2.9.1.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.1/AtikDPI-Android-v2.9.1.apk) dosyasını indirip kurun (istenirse tarayıcı/dosya yöneticisi için yükleme izni verin). Uygulama içindeki **Ayarlar -> Güncellemeleri denetle** düğmesiyle ayarlarınızı koruyarak yerinde güncelleyebilirsiniz.
+- **macOS:** [`AtikDPI-macOS-v2.9.2.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-macOS-v2.9.2.zip) arşivini indirip `Atik DPI.app` dosyasını **Applications** klasörüne taşıyın.
+- **Android (5.0 – 16 / API 21–36):** [`AtikDPI-Android-v2.9.2.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.2/AtikDPI-Android-v2.9.2.apk) dosyasını indirip kurun (istenirse tarayıcı/dosya yöneticisi için yükleme izni verin). Uygulama içindeki **Ayarlar -> Güncellemeleri denetle** düğmesiyle ayarlarınızı koruyarak yerinde güncelleyebilirsiniz.
 
 ### Genel Özellikler
 
@@ -97,15 +100,18 @@ Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri 
 İndirdiğiniz Windows kurulum dosyasını doğrulamak için PowerShell üzerinde şu komutu çalıştırabilirsiniz:
 
 ```powershell
-Get-FileHash .\AtikDPI-Setup-v2.9.1.exe -Algorithm SHA256
+Get-FileHash .\AtikDPI-Setup-v2.9.2.exe -Algorithm SHA256
 ```
 
-`v2.9.1` (`AtikDPI-Setup-v2.9.1.exe`) beklenen özeti:
-`d1893a3ffcbc64453c88bed47f311378270c931f3c602f03113b595e68677287`
+`v2.9.2` (`AtikDPI-Setup-v2.9.2.exe`) beklenen özeti:
+`369456bac12b162c87f9188d5817e2f4a5682598c9c162c8ffb5983199e1f79c`
 
 ### Yasal Bilgilendirme, Gizlilik ve Lisans
 
-- **Kullanım Koşulları ve Sorumluluk:** Atik DPI, yalnızca kişisel ve yasalara uygun kullanım amacıyla **"OLDUĞU GİBİ"** (herhangi bir garanti verilmeksizin) sunulur. Yazılımın yürürlükteki yerel mevzuata ve üçüncü taraf hizmet koşullarına uygun kullanımından doğan tüm sorumluluk kullanıcıya aittir.
-- **Gizlilik:** Atik DPI tarayıcı geçmişinizi, ziyaret ettiğiniz adresleri, DNS sorgularınızı veya kişisel dosyalarınızı asla toplamaz ve paylaşmaz. Yalnızca temel teknik durum ve erişim kontrol bilgileri cihaz üzerinde `AES-256-GCM` ile şifrelenip `TLS 1.2/1.3` üzerinden iletilebilir.
-- **Güncelleme Güvenliği:** Güncelleme denetimleri yalnızca bu depodaki `update.json` dosyasını okur ve kurulum dosyasının `SHA-256` özetini doğrulamadan çalıştırmaz.
-- **Koruma ve Kısıtlamalar:** Yayınlanan ikili dosyalar üzerinde tersine mühendislik, kod çözümleme (decompilation), yama veya izinsiz yeniden dağıtım yasaktır. Telif Hakkı © 2026 Yiğit Atik™ — ayrıntılı koşullar için [`LICENSE`](LICENSE) dosyasına bakın.
+- **Genel Amaçlı Kullanım:** Atik DPI; kullanıcının kendi cihazında çalışan genel amaçlı bir yerel ağ yapılandırma ve giden trafik filtreleme aracıdır. Kimlik doğrulama, ödeme duvarı veya yetkili erişim kontrollerini aşmaya yönelik değildir.
+- **Tek ve Münhasır Kullanıcı Sorumluluğu:** Yazılımın kurulumu ve kullanımının yürürlükteki yerel mevzuata, ağ kurallarına ve üçüncü taraf hizmet koşullarına uygun olduğundan emin olmak tamamen kullanıcının sorumluluğundadır.
+- **Garanti Reddi ve Sorumluluk Sınırı:** Yazılım yalnızca kişisel kullanım için **"OLDUĞU GİBİ"** sunulur; açık veya zımni hiçbir garanti verilmez. Yazar; yazılımın kullanımından doğabilecek hiçbir doğrudan/dolaylı zarardan, hizmet kesintisinden veya hesap yaptırımından sorumlu tutulamaz.
+- **Marka ve Tarafsızlık:** `Atik DPI` ve `Yiğit Atik™` ticari markaları Yiğit Atik'e aittir. Uyumluluk amacıyla anılan üçüncü taraf isimleri kendi hak sahiplerine aittir; herhangi bir resmi bağ veya onay ima etmez.
+- **Gizlilik (KVKK / GDPR):** Tarayıcı geçmişiniz, ziyaret ettiğiniz adresler, DNS sorgularınız, paket içerikleriniz veya kişisel dosyalarınız asla toplanmaz ve saklanmaz. Yalnızca temel teknik erişim ve oturum durumu bilgileri mesaj başına `HKDF-SHA256` + `AES-256-GCM` ile şifrelenerek `TLS 1.2/1.3` üzerinden iletilebilir.
+- **Güncelleme ve Bütünlük:** Güncelleme denetimleri HTTPS üzerinden `update.json` dosyasını doğrular ve paketin `SHA-256` özetini kontrol etmeden çalıştırmaz.
+- **Koruma ve Kısıtlamalar:** Derlenmiş ikili dosyalar üzerinde tersine mühendislik, kod çözümleme (decompilation), bellek/ikili yama, izinsiz analiz veya yeniden dağıtım yasaktır. Telif Hakkı © 2026 Yiğit Atik™ — bağlayıcı koşullar için [`LICENSE`](LICENSE) dosyasına bakın.

@@ -1,31 +1,62 @@
-Atik DPI Software License & Terms of Use
+Atik DPI Software License & Legal Terms of Use
 Copyright (c) 2026 Yiğit Atik™. All rights reserved.
 
 "Atik DPI" and "Yiğit Atik™" are trademarks of Yiğit Atik.
 
-1. Grant of License (Unmodified Binaries)
-Permission is hereby granted to end users to download, install, and use the
-unmodified compiled binary distributions of Atik DPI strictly for personal,
-non-commercial use, subject to the terms below.
+1. Grant of License (Unmodified Official Binaries)
+Permission is hereby granted to individual end users to download, install, and
+use unmodified official binary releases of Atik DPI strictly for personal,
+non-commercial use on devices they own or are authorized to administer,
+subject to all terms below.
 
-2. Restrictions
-Source code is proprietary and kept confidential unless explicitly released
-under separate written terms. You may not:
-  - Reverse engineer, decompile, disassemble, patch, or attempt to extract
-    internal keys or protected logic from the compiled binaries;
-  - Modify, redistribute modified builds, resell, rent, or sublicense the
-    software or any part thereof without prior written permission from Yiğit Atik.
+2. Proprietary Rights & Anti-Tamper Restrictions
+Source code, cryptographic protocols, obfuscation layers, and internal build
+assets remain confidential and proprietary to Yiğit Atik™ unless explicitly
+licensed in writing. You may not:
+  - Reverse engineer, decompile, disassemble, debug, hook, instrument,
+    memory-dump, patch, or attempt to extract keys or internal logic from any
+    compiled binary;
+  - Bypass or interfere with integrity verification, cryptographic sealing, or
+    access-control mechanisms;
+  - Modify, repackage, mirror without attribution, redistribute modified
+    builds, sell, rent, lease, or sublicense the software or any component.
 
-3. Lawful Use & User Responsibility
-Atik DPI is a general-purpose local network configuration and filtering utility.
-The user assumes sole responsibility for ensuring that their use complies with
-all applicable local laws, regulations, network policies, and third-party
-service agreements.
+3. General-Purpose Utility & Sole User Responsibility
+Atik DPI is a general-purpose, client-side network configuration and local
+packet-filtering utility. It does not circumvent authentication, paywalls, or
+authorized access controls, and does not access third-party servers on the
+user's behalf. The user assumes sole and exclusive responsibility for
+verifying that installation and operation comply with all applicable national
+and local laws, regulations, organizational policies, and third-party terms of
+service.
 
-4. Disclaimer of Warranty & Limitation of Liability
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE, AND NON-INFRINGEMENT. IN NO EVENT SHALL THE
-AUTHOR OR COPYRIGHT HOLDERS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
-SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING IN ANY WAY OUT OF THE USE
-OF THIS SOFTWARE.
+4. Local Filtering & Third-Party Intellectual Property
+Optional network filtering operates exclusively on the local device by
+preventing unwanted outbound tracking or advertisement requests prior to
+connection establishment. Atik DPI does not alter, store, host, or
+redistribute third-party websites or copyrighted material. All third-party
+product names and service marks referenced for compatibility belong to their
+respective owners and imply no affiliation, endorsement, or sponsorship.
+
+5. Privacy & Cryptographic Data Handling (KVKK / GDPR)
+Atik DPI never collects, inspects, stores, or transmits browsing history,
+visited URLs, DNS query contents, packet payloads, or personal user files.
+Minimal technical session and device-access status may be authenticated and
+transmitted end-to-end encrypted using per-message HKDF-SHA256 derived keys and
+AES-256-GCM over TLS 1.2/1.3. Official updates verify HTTPS transport and
+cryptographic SHA-256 package digests before execution.
+
+6. Disclaimer of Warranties
+THE SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT WARRANTY OF ANY
+KIND, EXPRESS, IMPLIED, OR STATUTORY, INCLUDING BUT NOT LIMITED TO IMPLIED
+WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, TITLE,
+ACCURACY, SECURITY, QUIET ENJOYMENT, AND NON-INFRINGEMENT.
+
+7. Limitation of Liability & Indemnification
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
+AUTHOR OR COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL,
+SPECIAL, EXEMPLARY, PUNITIVE, OR CONSEQUENTIAL DAMAGES, LOSS OF DATA, LOSS OF
+PROFITS, SERVICE INTERRUPTION, ACCOUNT RESTRICTION, OR REGULATORY PENALTY
+ARISING FROM OR RELATED TO THE USE OR INABILITY TO USE THIS SOFTWARE. You agree
+to indemnify and hold harmless the author from any claim or liability arising
+out of your use of the software in violation of these terms or applicable law.
