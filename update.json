@@ -1,14 +1,14 @@
 {
-  "version": "2.9.9",
-  "channel": "LTS",
-  "changelog": "- Masaüstü ve mobil uygulamalara tek tıkla hata bildirimi ve otomatik çökme raporu eklendi.\n- Yerel günlük kaydı ve platform tanılama altyapısı güçlendirildi.",
-  "sha256_win": "2ee3bbe6833ec2c779155a9cb947bb08f46ee14931cd4a56a6886099f19fe8da",
-  "sha256_linux": "3d98d9aa44b60d27948fe47fa7c47d527ab7f1acc9eed6947a42e1df0c04432c",
-  "sha256_macos": "439d813aa226adcade05d188e523b4654f370c35ba8326deca714a623ecb845b",
-  "sha256_android": "72db220b9886e860b1fb3b74640261778fb209c978995c0100470c9765396069",
-  "download_url_win": "https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.9.exe",
-  "download_url_linux": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.9/AtikDPI-Linux-x64-v2.9.9.tar.gz",
-  "download_url_macos": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.9/AtikDPI-macOS-v2.9.9.zip",
-  "download_url_android": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.9/AtikDPI-Android-v2.9.9.apk",
-  "release_url": "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest"
+    "version":  "2.9.10",
+    "channel":  "LTS",
+    "changelog":  "- Android uygulama simgesi, bildirim/Hızlı Ayarlar simgesi ve arayüzler için geometrik Wi-Fi logosu ve favicon eklendi.",
+    "sha256_win":  "dcc1c1a6161f30628623b6c5c5faabf50ab4f3f3c1358c00fb98dddd24c6ed2d",
+    "sha256_linux":  "ce304f91a80300d56de824bc9cbd10a930d47b663a807128fe4a65c83459a239",
+    "sha256_macos":  "b97c08eebec7399e65ca8cc63377ae47ebd355feaadbb2d962b4150101a8d3f3",
+    "sha256_android":  "fe150c0aaef09fb16d05e6db2fb3acc41cb132499cda024c1f75f11a306771b3",
+    "download_url_win":  "https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.10.exe",
+    "download_url_linux":  "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.10/AtikDPI-Linux-x64-v2.9.10.tar.gz",
+    "download_url_macos":  "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.10/AtikDPI-macOS-v2.9.10.zip",
+    "download_url_android":  "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.10/AtikDPI-Android-v2.9.10.apk",
+    "release_url":  "https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest"
 }
