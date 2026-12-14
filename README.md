@@ -1,6 +1,6 @@
 # Atik DPI
 
-Atik DPI (`v2.9.4 LTS`) is a lightweight local network optimization, encrypted DNS (DoH), and optional on-device ad and pop-up filtering utility. It runs directly on your device without remote proxy servers or kernel drivers.
+Atik DPI (`v2.9.5 LTS`) is a lightweight local network optimization, encrypted DNS (DoH), and optional on-device ad and pop-up filtering utility. It runs directly on your device without remote proxy servers or kernel drivers.
 
 This repository hosts compiled public releases and verification checksums only. Application source code is kept private.
 
@@ -8,38 +8,39 @@ This repository hosts compiled public releases and verification checksums only. 
 
 | Platform | Package | Link |
 | :--- | :--- | :--- |
-| Windows (x64 / x86) | `AtikDPI-Setup-v2.9.4.exe` (~695 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.4.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Setup-v2.9.4.exe) |
-| Linux (x64) | `AtikDPI-Linux-x64-v2.9.4.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Linux-x64-v2.9.4.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| macOS (Universal) | `AtikDPI-macOS-v2.9.4.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-macOS-v2.9.4.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
-| Android (5.0 – 16 / API 21–36) | `AtikDPI-Android-v2.9.4.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Android-v2.9.4.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| Windows (x64 / x86) | `AtikDPI-Setup-v2.9.5.exe` (~696 KB) | [Direct Download](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.5.exe) · [Release](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Setup-v2.9.5.exe) |
+| Linux (x64) | `AtikDPI-Linux-x64-v2.9.5.tar.gz` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Linux-x64-v2.9.5.tar.gz) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| macOS (Universal) | `AtikDPI-macOS-v2.9.5.zip` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-macOS-v2.9.5.zip) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
+| Android (5.0 – 16 / API 21–36) | `AtikDPI-Android-v2.9.5.apk` | [Download](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Android-v2.9.5.apk) · [Releases](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/latest) |
 
 ## Installation
 
 ### Windows
-1. Download [`AtikDPI-Setup-v2.9.4.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.4.exe).
+1. Download [`AtikDPI-Setup-v2.9.5.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.5.exe).
 2. Run the installer (administrator privileges are not required).
 3. Future updates can be installed in place from **Settings -> Check for updates** without resetting your configuration.
 
 ### Linux (x64)
-Run the command below in a terminal to download and install `v2.9.4`:
+Run the command below in a terminal to download and install `v2.9.5`:
 ```bash
-curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Linux-x64-v2.9.4.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
+curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Linux-x64-v2.9.5.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
 ```
 
 ### macOS
-1. Download [`AtikDPI-macOS-v2.9.4.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-macOS-v2.9.4.zip).
+1. Download [`AtikDPI-macOS-v2.9.5.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-macOS-v2.9.5.zip).
 2. Extract the archive and move `Atik DPI.app` to your **Applications** folder.
 
 ### Android
-1. Download [`AtikDPI-Android-v2.9.4.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Android-v2.9.4.apk).
+1. Download [`AtikDPI-Android-v2.9.5.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Android-v2.9.5.apk).
 2. Open the APK file to install (allow installation from your browser or file manager if prompted).
 3. Use **Settings -> Check for updates** inside the app to update in place while keeping your settings.
 
 ## Overview
 
-- **Local Packet Handling:** Standards-compliant local connection splitting calibrated for web browsing, media, and community platforms.
-- **Built-in Encrypted DNS (DoH):** Resolves DNS queries over HTTPS with automatic network profiling.
-- **On-Device Content & Ad Filter:** Optional client-side filter for ad networks, trackers, and intrusive pop-ups while preserving normal site functionality and essential portals.
+- **Local Packet Handling:** Standards-compliant local connection optimization calibrated for web browsing, media, and community platforms.
+- **Built-in Encrypted DNS (DoH):** Resolves DNS queries over HTTPS (Cloudflare Security, AdGuard, Mullvad, Quad9, Google) with automatic network profiling.
+- **On-Device Ad, Pop-Up & Threat Filter:** Optional client-side filter for ad networks, trackers, intrusive pop-ups, phishing, cryptominers, and known malicious domains, plus custom allow/block lists and a Roblox prompt toggle.
+- **Full-Device Mobile Safety:** On Android (5.0–16) and iOS, runs locally via the OS VPN interface while automatically excluding banking apps, e-Devlet, and core system portals.
 - **Low Footprint:** Uses roughly 21 MB of memory with near-zero idle CPU usage.
 
 ## Checksum Verification (SHA-256)
@@ -47,13 +48,13 @@ curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases
 Verify the Windows installer after downloading:
 
 ```powershell
-Get-FileHash .\AtikDPI-Setup-v2.9.4.exe -Algorithm SHA256
+Get-FileHash .\AtikDPI-Setup-v2.9.5.exe -Algorithm SHA256
 ```
 
-Expected SHA-256 for `v2.9.4` (`AtikDPI-Setup-v2.9.4.exe`):
+Expected SHA-256 for `v2.9.5` (`AtikDPI-Setup-v2.9.5.exe`):
 
 ```text
-e90fc637228cfb84543b0afa1d377b45c5146024bdfab865b89a8194f028e543
+8c2be55a857eca7a2cb71d7a3b23600d65cc0172b5b11a6508ccd171d44e2225
 ```
 
 Checksums for all platforms are also recorded in [`SHA256SUMS.txt`](SHA256SUMS.txt).
@@ -74,25 +75,26 @@ Copyright © 2026 Yiğit Atik™. See [`LICENSE`](LICENSE) for full binding term
 
 ## Türkçe Açıklama ve Kurulum
 
-Atik DPI (`v2.9.4 LTS`), yerel ağ düzenleme, yerleşik şifreli DNS (DoH) ve isteğe bağlı cihaz içi reklam/pop-up filtreleme sunan hafif bir yardımcı yazılımdır. Uzak sunucular veya çekirdek (kernel) sürücüsü kullanmadan doğrudan cihazınızda çalışır.
+Atik DPI (`v2.9.5 LTS`), yerel ağ düzenleme, yerleşik şifreli DNS (DoH) ve isteğe bağlı cihaz içi reklam/pop-up filtreleme sunan hafif bir yardımcı yazılımdır. Uzak sunucular veya çekirdek (kernel) sürücüsü kullanmadan doğrudan cihazınızda çalışır.
 
 Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri paylaşılır; uygulamanın kaynak kodu gizli tutulur.
 
 ### İndirme ve Kurulum
 
-- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.9.4.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.4.exe) (~695 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
+- **Windows (x64 / x86):** [`AtikDPI-Setup-v2.9.5.exe`](https://raw.githubusercontent.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/main/releases/AtikDPI-Setup-v2.9.5.exe) (~696 KB) dosyasını indirip çalıştırın (yönetici izni gerekmez). Yeni sürümleri ayarlarınızı kaybetmeden uygulama içindeki **Ayarlar -> Güncellemeleri denetle** bölümünden doğrudan yükleyebilirsiniz.
 - **Linux (x64):**
   ```bash
-  curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Linux-x64-v2.9.4.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
+  curl -fsSL https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Linux-x64-v2.9.5.tar.gz -o /tmp/atik.tar.gz && tar -xzf /tmp/atik.tar.gz -C /tmp && bash /tmp/atik-dpi-linux/install.sh
   ```
-- **macOS:** [`AtikDPI-macOS-v2.9.4.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-macOS-v2.9.4.zip) arşivini indirip `Atik DPI.app` dosyasını **Applications** klasörüne taşıyın.
-- **Android (5.0 – 16 / API 21–36):** [`AtikDPI-Android-v2.9.4.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.4/AtikDPI-Android-v2.9.4.apk) dosyasını indirip kurun (istenirse tarayıcı/dosya yöneticisi için yükleme izni verin). Uygulama içindeki **Ayarlar -> Güncellemeleri denetle** düğmesiyle ayarlarınızı koruyarak yerinde güncelleyebilirsiniz.
+- **macOS:** [`AtikDPI-macOS-v2.9.5.zip`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-macOS-v2.9.5.zip) arşivini indirip `Atik DPI.app` dosyasını **Applications** klasörüne taşıyın.
+- **Android (5.0 – 16 / API 21–36):** [`AtikDPI-Android-v2.9.5.apk`](https://github.com/YigitAtik41/YigitAtik41-Atik-DPI-Releases/releases/download/v2.9.5/AtikDPI-Android-v2.9.5.apk) dosyasını indirip kurun (istenirse tarayıcı/dosya yöneticisi için yükleme izni verin). Uygulama içindeki **Ayarlar -> Güncellemeleri denetle** düğmesiyle ayarlarınızı koruyarak yerinde güncelleyebilirsiniz.
 
 ### Genel Özellikler
 
 - **Yerel Bağlantı İşleme:** Web gezintisi, medya ve topluluk platformları için standartlara uygun yerel bağlantı düzenleme.
-- **Yerleşik Şifreli DNS (DoH):** Ağ yapısına uygun şifreli DNS çözümlemesi ile düşük gecikme.
-- **Cihaz İçi Reklam ve Pop-Up Filtresi:** İzleyicileri ve istenmeyen açılır pencereleri cihaz üzerinde engeller; temel hizmetler ve portallar kesintisiz çalışır.
+- **Yerleşik Şifreli DNS (DoH):** Ağ yapısına uygun şifreli DNS (Cloudflare Security, AdGuard, Mullvad, Quad9, Google) ile düşük gecikmeli çözümleme.
+- **Cihaz İçi Reklam, Pop-Up ve Zararlı Filtresi:** Reklam ağlarını, izleyicileri, pop-up yönlendirmelerini, kimlik avı (phishing), madenci ve zararlı alan adlarını cihaz üzerinde durdurur; özel beyaz/kara liste ve Roblox bildirim ayarı sunar.
+- **Tüm Cihazlarda Güvenli Koruma:** Android (5.0–16) ve iOS'ta yalnızca cihaz içi yerel VPN arabirimiyle çalışır; bankacılık, e-Devlet ve temel sistem portallarını otomatik korur.
 - **Hafif Çalışma:** Boşta neredeyse sıfır işlemci ve yaklaşık 21 MB bellek tüketir.
 
 ### Dosya Bütünlüğü (SHA-256)
@@ -100,11 +102,11 @@ Bu depoda yalnızca derlenmiş genel sürümler ve SHA-256 doğrulama özetleri 
 İndirdiğiniz Windows kurulum dosyasını doğrulamak için PowerShell üzerinde şu komutu çalıştırabilirsiniz:
 
 ```powershell
-Get-FileHash .\AtikDPI-Setup-v2.9.4.exe -Algorithm SHA256
+Get-FileHash .\AtikDPI-Setup-v2.9.5.exe -Algorithm SHA256
 ```
 
-`v2.9.4` (`AtikDPI-Setup-v2.9.4.exe`) beklenen özeti:
-`e90fc637228cfb84543b0afa1d377b45c5146024bdfab865b89a8194f028e543`
+`v2.9.5` (`AtikDPI-Setup-v2.9.5.exe`) beklenen özeti:
+`8c2be55a857eca7a2cb71d7a3b23600d65cc0172b5b11a6508ccd171d44e2225`
 
 ### Yasal Bilgilendirme, Gizlilik ve Lisans
 
